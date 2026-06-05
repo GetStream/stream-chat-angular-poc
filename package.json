@@ -28,7 +28,7 @@
     "jquery": "^3.6.0",
     "lodash.uniqby": "^4.7.0",
     "rxjs": "~6.6.0",
-    "stream-chat": "^3.7.0",
+    "stream-chat": "^9.45.0",
     "tslib": "^2.0.0",
     "zone.js": "~0.11.3"
   },
