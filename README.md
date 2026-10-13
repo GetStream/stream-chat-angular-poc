@@ -1,3 +1,5 @@
+> **This repository is archived and will be deleted.** It is no longer maintained. For a current alternative, see [stream-chat-angular](https://github.com/GetStream/stream-chat-angular).
+
 # AngularWorkspace
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.2.10.
